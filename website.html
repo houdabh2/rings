@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Showcase</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h2>TechGadget</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#product">Product</a></li>
+                <li><a href="#similar">Similar Products</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+       
+        <section id="product" class="product-section">
+            <div class="product-container">
+                <div class="product-image">
+                    <img src="pexels-pixabay-267394.jpg" alt="smart watch">
+                </div>
+                <div class="product-info">
+                    <h1>smart watch</h1>
+                    <p class="price">20000 dz</p>
+                    <p class="description">Experience the future with our latest smart watch, featuring advanced health monitoring, long battery life, and sleek design.</p>
+                    
+                   
+                    <div class="model-selector">
+                        <label for="model">Select Model:</label>
+                        <select id="model" name="model">
+                            <option value="standard">Standard - 15000 DZ</option>
+                            <option value="premium">Premium - 25000 DZ</option>
+                            <option value="limited">Limited Edition - 35000 DZ</option> 
+                        </select>
+                    </div>
+                    
+                 
+                    <button class="add-to-cart">Add to Cart 🛒</button>
+                </div>
+            </div>
+        </section>
+
+       
+        <section id="similar" class="similar-products">
+            <h2>Similar Products You Might Like</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Smart Watch Sport">
+                    <h3>Smart Watch </h3>
+                    <p>2000dz</p>
+                    <button>View Details</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Fitness Tracker">
+                    <h3>Fitness Tracker Plus</h3>
+                    <p>14900 dz</p>
+                    <button>View Details</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Luxury Watch">
+                    <h3>Luxury Edition</h3>
+                    <p>59999 dz</p>
+                    <button>View Details</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Kids Smart Watch">
+                    <h3>Kids Smart Watch</h3>
+                    <p>12799 dz</p>
+                    <button>View Details</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials">
+            <h2>Customer Reviews</h2>
+            <div class="reviews-container">
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <span class="reviewer-name">Rim Ailane</span>
+                        <span class="review-date">2 hours ago</span>
+                    </div>
+                    <p class="review-comment">"Amazing product! Battery life is incredible and the features are exactly what I needed."</p>
+                    <div class="review-actions">
+                        <span class="thumbs-up">👍 12</span>
+                        <span class="thumbs-down">👎 2</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <span class="reviewer-name">Romilly</span>
+                        <span class="review-date">1 day ago</span>
+                    </div>
+                    <p class="review-comment">"Great value for money. The design is sleek and the fitness tracking is very accurate."</p>
+                    <div class="review-actions">
+                        <span class="thumbs-up">👍 8</span>
+                        <span class="thumbs-down">👎 0</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <span class="reviewer-name">Maya benamor </span>
+                        <span class="review-date">3 days ago</span>
+                    </div>
+                    <p class="review-comment">"Excellent customer support and fast shipping. The watch exceeded my expectations!"</p>
+                    <div class="review-actions">
+                        <span class="thumbs-up">👍 15</span>
+                        <span class="thumbs-down">👎 1</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       
+        <section id="contact" class="contact-section">
+            <h2>Contact Us</h2>
+            <form class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group full-width">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Enter your message"></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+   
+</body>
+</html>
